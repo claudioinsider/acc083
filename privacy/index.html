@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidade — EMS Engenharia e Soluções Ambientais. CNPJ 48.311.307/0001-30. Capinzal/SC.">
+  <title>Política de Privacidade | EMS Engenharia e Soluções Ambientais</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%231d3825'/><text y='.92em' font-size='44' font-family='sans-serif' font-weight='800' fill='%23d9c89a' x='14'>EMS</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --forest: #1d3825;
+      --forest-dark: #12241a;
+      --forest-deep: #081610;
+      --forest-light: #2f5239;
+      --moss: #6b8f5a;
+      --moss-dark: #4d6c40;
+      --moss-light: #94b385;
+      --sand: #d9c89a;
+      --sand-light: #ebdfb8;
+      --sand-dark: #b8a574;
+      --graphite: #3a3d3a;
+      --graphite-light: #6a6e69;
+      --bg: #f8f5ea;
+      --bg-2: #ede7d3;
+      --white: #ffffff;
+      --ink: #181c19;
+      --ink-soft: #3e4540;
+      --grey: #767b76;
+      --line: rgba(29,56,37,0.13);
+      --font-display: 'Fraunces', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--ink); overflow-x: hidden; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-2); }
+    ::-webkit-scrollbar-thumb { background: var(--forest); border-radius: 4px; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0 4vw; height: 80px;
+      background: rgba(248,245,234,0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .nav-logo-badge {
+      width: 48px; height: 48px;
+      background: var(--forest); border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: 13px; color: var(--sand); font-weight: 800;
+    }
+    .nav-logo-text { font-family: var(--font-display); font-size: 1.3rem; color: var(--forest); font-weight: 700; letter-spacing: -0.3px; }
+    .nav-logo-text span { color: var(--moss-dark); font-style: italic; font-weight: 500; }
+    .nav-back {
+      font-family: var(--font-body); font-size: 0.88rem; font-weight: 500;
+      color: var(--ink-soft); text-decoration: none; letter-spacing: 0.3px;
+      display: flex; align-items: center; gap: 6px;
+      transition: color 0.25s;
+    }
+    .nav-back:hover { color: var(--forest); }
+
+    .page-header {
+      padding: 140px 4vw 70px;
+      background:
+        radial-gradient(ellipse 55% 50% at 78% 45%, rgba(107,143,90,0.18) 0%, transparent 65%),
+        linear-gradient(135deg, var(--forest-deep) 0%, var(--forest-dark) 55%, var(--forest) 100%);
+      color: var(--sand-light);
+      position: relative; overflow: hidden;
+    }
+    .page-header-topo {
+      position: absolute; inset: 0; pointer-events: none; opacity: 0.06;
+      background-image:
+        repeating-radial-gradient(circle at 75% 50%, transparent 0 40px, var(--sand) 40px 41px),
+        repeating-radial-gradient(circle at 75% 50%, transparent 0 80px, var(--moss) 80px 81px);
+    }
+    .page-header-inner { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; }
+    .page-header-tag {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: rgba(107,143,90,0.16); border: 1px solid rgba(107,143,90,0.45);
+      padding: 0.45rem 1.1rem; border-radius: 30px;
+      font-family: var(--font-mono); font-size: 0.73rem; font-weight: 500;
+      color: var(--moss-light); letter-spacing: 1.4px; text-transform: uppercase;
+      margin-bottom: 1.4rem;
+    }
+    .page-header h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.08; letter-spacing: -1px; font-weight: 700;
+      color: var(--bg); margin-bottom: 1rem;
+    }
+    .page-header h1 em { color: var(--sand); font-style: italic; font-weight: 500; }
+    .page-header-meta {
+      font-family: var(--font-mono); font-size: 0.76rem;
+      color: rgba(248,245,234,0.55); letter-spacing: 1px;
+    }
+
+    .content {
+      max-width: 860px; margin: 0 auto; padding: 4rem 2rem 5rem;
+    }
+
+    .update-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--bg-2); border-left: 3px solid var(--forest);
+      padding: 0.75rem 1.2rem; border-radius: 0 8px 8px 0;
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 500;
+      color: var(--forest); letter-spacing: 0.8px;
+      margin-bottom: 3rem;
+    }
+
+    .privacy-card {
+      background: var(--white); border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(29,56,37,0.06);
+      padding: 2.4rem 2.6rem;
+      margin-bottom: 1.4rem;
+      border-top: 3px solid transparent;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .privacy-card:hover { border-top-color: var(--moss); box-shadow: 0 6px 24px rgba(29,56,37,0.1); }
+
+    .card-number {
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      color: var(--moss-dark); letter-spacing: 2px; text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+    .privacy-card h2 {
+      font-family: var(--font-display); font-size: 1.4rem; font-weight: 700;
+      color: var(--forest); margin-bottom: 1rem;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .privacy-card h2 .card-icon { font-size: 1.2rem; }
+    .privacy-card p {
+      font-size: 0.95rem; line-height: 1.8; color: var(--ink-soft);
+      margin-bottom: 0.8rem;
+    }
+    .privacy-card p:last-child { margin-bottom: 0; }
+    .privacy-card ul {
+      padding-left: 1.3rem; margin: 0.5rem 0 0.8rem;
+      display: flex; flex-direction: column; gap: 0.35rem;
+    }
+    .privacy-card ul li {
+      font-size: 0.94rem; line-height: 1.7; color: var(--ink-soft);
+    }
+    .privacy-card ul li::marker { color: var(--moss-dark); }
+    .privacy-card strong { color: var(--forest); font-weight: 600; }
+
+    .company-data-block {
+      background: var(--bg-2); border-left: 3px solid var(--forest);
+      padding: 1.1rem 1.4rem; border-radius: 0 8px 8px 0;
+      margin-top: 1rem;
+    }
+    .company-data-block p {
+      font-size: 0.9rem; line-height: 1.75; color: var(--forest-dark);
+      margin-bottom: 0 !important;
+    }
+    .company-data-block strong { color: var(--forest); }
+
+    .rights-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0.8rem; margin-top: 1rem;
+    }
+    .right-item {
+      background: var(--bg); border-radius: 8px; padding: 0.9rem 1rem;
+      border-left: 2px solid var(--moss);
+    }
+    .right-item strong {
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      color: var(--moss-dark); letter-spacing: 0.8px; text-transform: uppercase;
+      display: block; margin-bottom: 0.25rem;
+    }
+    .right-item span { font-size: 0.86rem; color: var(--ink-soft); line-height: 1.5; }
+
+    footer {
+      background: var(--forest-deep); padding: 50px 4vw 36px;
+      color: rgba(217,200,154,0.65); border-top: 4px solid var(--moss);
+    }
+    .footer-inner { max-width: 860px; margin: 0 auto; }
+    .footer-brand-line {
+      font-family: var(--font-display); font-size: 1.5rem;
+      color: var(--bg); font-weight: 700; margin-bottom: 0.5rem;
+    }
+    .footer-brand-line span { color: var(--moss-light); font-style: italic; font-weight: 500; }
+    .footer-meta {
+      font-size: 0.82rem; color: rgba(217,200,154,0.5); line-height: 1.7;
+      margin-bottom: 1.6rem;
+    }
+    .footer-divider { border: none; border-top: 1px solid rgba(217,200,154,0.1); margin: 1.6rem 0; }
+    .footer-bottom-line {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-copy { font-size: 0.78rem; color: rgba(217,200,154,0.4); }
+    .footer-back-link {
+      font-size: 0.78rem; color: rgba(217,200,154,0.4);
+      text-decoration: none; transition: color 0.25s;
+    }
+    .footer-back-link:hover { color: var(--sand); }
+
+    @media (max-width: 640px) {
+      .content { padding: 2.5rem 1.2rem 4rem; }
+      .privacy-card { padding: 1.8rem 1.4rem; }
+      .rights-grid { grid-template-columns: 1fr; }
+      .page-header { padding: 120px 4vw 50px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../" class="nav-logo">
+    <div class="nav-logo-badge">EMS</div>
+    <div class="nav-logo-text">EMS <span>Engenharia Ambiental</span></div>
+  </a>
+  <a href="../" class="nav-back">← Voltar ao site</a>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-topo"></div>
+  <div class="page-header-inner">
+    <div class="page-header-tag">🌿 LGPD · Lei 13.709/2018</div>
+    <h1>Política de <em>Privacidade</em></h1>
+    <p class="page-header-meta">CNPJ 48.311.307/0001-30 · EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA · Capinzal/SC</p>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="update-badge">
+    📅 Última atualização: 23 de abril de 2026
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 01</div>
+    <h2><span class="card-icon">🏢</span> Informações Gerais</h2>
+    <p>Esta Política de Privacidade descreve como a <strong>EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA</strong> coleta, utiliza, armazena e protege os dados pessoais de seus clientes, parceiros e visitantes do site, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+    <div class="company-data-block">
+      <p>
+        <strong>Razão Social:</strong> EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA<br>
+        <strong>CNPJ:</strong> 48.311.307/0001-30<br>
+        <strong>Endereço:</strong> R Valcir Amelio Moretto, 280 — Bairro São Cristóvão — Capinzal – SC — CEP: 89.665-000<br>
+        <strong>Telefone:</strong> (49) 8829-5043<br>
+        <strong>E-mail:</strong> MARCO.SANTOS.JBA@GMAIL.COM<br>
+        <strong>Base Legal:</strong> Execução de contratos, cumprimento de obrigações legais e legítimo interesse (art. 7º, LGPD)
+      </p>
+    </div>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 02</div>
+    <h2><span class="card-icon">📋</span> Dados Coletados</h2>
+    <p>Ao entrar em contato, solicitar orçamento, contratar serviços ou utilizar o formulário deste site, podemos coletar os seguintes dados pessoais:</p>
+    <ul>
+      <li>Nome completo do solicitante ou responsável técnico</li>
+      <li>Número de telefone para contato</li>
+      <li>Endereço de e-mail</li>
+      <li>Endereço do imóvel, propriedade rural ou empreendimento a ser atendido</li>
+      <li>Informações sobre o escopo do projeto, demanda técnica ou área de atuação desejada (engenharia, agronomia, paisagismo, treinamento etc.)</li>
+      <li>Dados de pessoa jurídica: CNPJ, razão social e nome do contato, quando aplicável</li>
+      <li>Documentação técnica fornecida voluntariamente para elaboração de proposta ou execução dos serviços</li>
+    </ul>
+    <p>Dados de navegação como endereço IP, tipo de dispositivo e páginas acessadas podem ser coletados automaticamente para fins de segurança e melhoria do site.</p>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 03</div>
+    <h2><span class="card-icon">🎯</span> Finalidade do Tratamento</h2>
+    <p>Os dados coletados são utilizados exclusivamente para as seguintes finalidades:</p>
+    <ul>
+      <li>Elaborar orçamentos e propostas técnicas personalizadas para engenharia, consultoria agronômica, paisagismo, representação comercial ou treinamento profissional</li>
+      <li>Agendar visitas técnicas, inspeções de campo ou reuniões de alinhamento</li>
+      <li>Formalizar contratos de prestação de serviços e documentos técnicos</li>
+      <li>Enviar laudos, relatórios, projetos e demais entregas contratadas</li>
+      <li>Manter comunicação sobre andamento de projetos em execução</li>
+      <li>Enviar informações sobre novos serviços ou áreas de atuação, quando autorizado pelo titular</li>
+      <li>Cumprir obrigações legais, fiscais e regulatórias perante órgãos competentes (CREA, CFMV, Receita Federal, etc.)</li>
+    </ul>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 04</div>
+    <h2><span class="card-icon">🔒</span> Armazenamento e Segurança</h2>
+    <p>Os dados pessoais são armazenados em sistemas e dispositivos com controle de acesso restrito aos colaboradores responsáveis pela prestação dos serviços.</p>
+    <p>Adotamos medidas técnicas e organizacionais para proteger as informações contra acesso não autorizado, perda, alteração ou divulgação indevida, incluindo senhas de acesso, controle de permissões e uso de conexões seguras.</p>
+    <p>Os dados são mantidos pelo período necessário à execução do contrato e ao cumprimento das obrigações legais, sendo eliminados após o vencimento dos prazos legais aplicáveis, salvo quando houver obrigação de guarda mais longa prevista em lei.</p>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 05</div>
+    <h2><span class="card-icon">🤝</span> Compartilhamento de Dados</h2>
+    <p>A EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA <strong>não vende, cede ou compartilha</strong> dados pessoais com terceiros para fins comerciais.</p>
+    <p>O compartilhamento pode ocorrer, de forma limitada e estritamente necessária, nas seguintes situações:</p>
+    <ul>
+      <li>Parceiros técnicos ou subcontratados envolvidos diretamente na execução de um projeto ou serviço contratado pelo titular</li>
+      <li>Órgãos públicos, conselhos profissionais (CREA, CFMV) e entidades reguladoras, quando exigido por lei</li>
+      <li>Escritórios de contabilidade ou assessoria jurídica, para fins de cumprimento de obrigações legais, sob cláusula de confidencialidade</li>
+    </ul>
+    <p>Em todos os casos, o compartilhamento segue os princípios da necessidade e proporcionalidade previstos na LGPD.</p>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 06</div>
+    <h2><span class="card-icon">⚖️</span> Seus Direitos</h2>
+    <p>Conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem os seguintes direitos sobre seus dados pessoais:</p>
+    <div class="rights-grid">
+      <div class="right-item">
+        <strong>Confirmação e Acesso</strong>
+        <span>Saber se tratamos seus dados e obter uma cópia deles.</span>
+      </div>
+      <div class="right-item">
+        <strong>Correção</strong>
+        <span>Solicitar a atualização de dados incompletos, inexatos ou desatualizados.</span>
+      </div>
+      <div class="right-item">
+        <strong>Anonimização ou Exclusão</strong>
+        <span>Pedir o bloqueio, anonimização ou eliminação de dados desnecessários ou excessivos.</span>
+      </div>
+      <div class="right-item">
+        <strong>Portabilidade</strong>
+        <span>Receber seus dados em formato estruturado para transferência a outro fornecedor.</span>
+      </div>
+      <div class="right-item">
+        <strong>Oposição</strong>
+        <span>Opor-se ao tratamento realizado com fundamento em legítimo interesse.</span>
+      </div>
+      <div class="right-item">
+        <strong>Revogação do Consentimento</strong>
+        <span>Retirar sua autorização a qualquer momento, sem prejuízo dos tratamentos anteriores.</span>
+      </div>
+    </div>
+    <p style="margin-top:1rem">Para exercer qualquer desses direitos, entre em contato pelo e-mail ou telefone indicados na seção 7.</p>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 07</div>
+    <h2><span class="card-icon">✉️</span> Contato do Responsável</h2>
+    <p>Para dúvidas, solicitações relacionadas a dados pessoais ou para exercer seus direitos como titular, entre em contato com o responsável pelo tratamento de dados da EMS:</p>
+    <div class="company-data-block">
+      <p>
+        <strong>EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA</strong><br>
+        E-mail: <a href="mailto:MARCO.SANTOS.JBA@GMAIL.COM" style="color:var(--forest);font-weight:600">MARCO.SANTOS.JBA@GMAIL.COM</a><br>
+        Telefone: <a href="tel:+554988295043" style="color:var(--forest);font-weight:600">(49) 8829-5043</a><br>
+        Endereço: R Valcir Amelio Moretto, 280 — São Cristóvão — Capinzal – SC — CEP: 89.665-000<br>
+        Atendimento: Segunda a Sexta, 08h–18h | Sábado, 08h–12h
+      </p>
+    </div>
+    <p>Responderemos à sua solicitação no menor prazo possível, respeitando os prazos legais estabelecidos pela LGPD.</p>
+  </div>
+
+  <div class="privacy-card">
+    <div class="card-number">Seção 08</div>
+    <h2><span class="card-icon">🔄</span> Alterações desta Política</h2>
+    <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças em nossas práticas, nos serviços prestados ou em requisitos legais. A data da última atualização é sempre exibida no topo desta página.</p>
+    <p>Recomendamos que você consulte este documento periodicamente. Em caso de alterações relevantes que afetem o tratamento dos seus dados, notificaremos pelos meios de contato disponíveis quando aplicável.</p>
+    <p>O uso continuado de nossos serviços ou deste site após a publicação de uma versão atualizada implica a aceitação dos novos termos.</p>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-line">EMS <span>Engenharia & Soluções Ambientais</span></div>
+    <div class="footer-meta">
+      EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA · CNPJ: 48.311.307/0001-30<br>
+      R Valcir Amelio Moretto, 280 — São Cristóvão — Capinzal – SC — CEP: 89.665-000<br>
+      Tel: (49) 8829-5043 · MARCO.SANTOS.JBA@GMAIL.COM
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom-line">
+      <span class="footer-copy">© 2026 EMS - ENGENHARIA E SOLUCOES AMBIENTAIS LTDA — Todos os direitos reservados.</span>
+      <a href="../" class="footer-back-link">← Voltar ao site principal</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
